@@ -14,8 +14,8 @@ import scipy.linalg
 ROOT = Path(__file__).resolve().parent / "qfi_multisample_results_P75_P85_N8_full_repeats"
 STATE_DIR = ROOT / "target_states"
 STATE_DIR.mkdir(parents=True, exist_ok=True)
-PURITIES = (0.75, 0.85)
-N_STATES = 8
+PURITIES = (0.75, 0.80)
+N_STATES = 5
 N_FULL_TRAIN_RUNS = 1  # change to 1 for a shorter pilot; to 5 for more initializations
 N_A = 4
 N_R = 4
